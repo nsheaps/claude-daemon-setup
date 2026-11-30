@@ -21,7 +21,7 @@
     "@types/bun": "^1.4.4",
     "@types/node": "^26.6.6",
     "eslint": "^10.14.0",
-    "release-it": "^21.1.1",
+    "release-it": "^21.1.2",
     "typescript": "^7.0.2",
     "typescript-eslint": "^8.72.1"
   }
