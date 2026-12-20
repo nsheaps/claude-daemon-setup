@@ -444,7 +444,7 @@ __metadata:
   dependencies:
     "@eslint/js": "npm:^10.0.1"
     "@release-it/conventional-changelog": "npm:^12.0.2"
-    "@types/bun": "npm:^1.4.4"
+    "@types/bun": "npm:^1.4.5"
     "@types/node": "npm:^26.6.6"
     eslint: "npm:^10.15.0"
     release-it: "npm:^21.1.2"
@@ -653,12 +653,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@types/bun@npm:^1.4.4":
-  version: 1.4.5
-  resolution: "@types/bun@npm:1.4.5"
+"@types/bun@npm:^1.4.5":
+  version: 1.5.0
+  resolution: "@types/bun@npm:1.5.0"
   dependencies:
-    bun-types: "npm:1.4.5"
-  checksum: 10c0/6960d6a1da5e860940986de21a5da779e22601f2bc2575126c6cf7039ece6f4aa107bd3a078ae97c650cfeba62c070759648c6c855a0baabf838307803936255
+    bun-types: "npm:1.5.0"
+  checksum: 10c0/f6302c0eb8ec69eea855c9b626e007280c04698ca0cc5188b9ea3703b868658736ce7f6cd42db9f48bb6bfeae008ee8cca5525926812f9f62ff39e51f267c5cb
   languageName: node
   linkType: hard
 
@@ -1089,13 +1089,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"bun-types@npm:1.4.5":
-  version: 1.4.5
-  resolution: "bun-types@npm:1.4.5"
+"bun-types@npm:1.5.0":
+  version: 1.5.0
+  resolution: "bun-types@npm:1.5.0"
   dependencies:
     "@types/node": "npm:*"
     undici-types: "npm:*"
-  checksum: 10c0/62684ad58b34e8d41c00d53bdf6989f14a11e8be25eea0d2793705b688994a9d02916648613d9d5d53b5a8841b73ee584db41f213112b9828763e788998303d8
+  checksum: 10c0/14d7aab4113f5f9008facb8577d6de144f23e3ef86a8f46e7e08a3f1fa27e27c090c8908ddf51742f792ebd406b89126d8b837b9908620c2ffcadb7fab7143f8
   languageName: node
   linkType: hard
 
